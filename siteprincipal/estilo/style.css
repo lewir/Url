@@ -1,0 +1,100 @@
+@charset "URF-8";
+
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(../back.jpeg);
+}
+header{
+    background-color: rgb(137, 216, 19);
+    text-align: center;
+}
+header > h1{
+    padding: 10px;
+    text-align: center;
+}
+span#burguer{
+    background-color: rgb(137, 216, 19);
+    color: white;
+    display: block;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+
+}
+span#burguer:hover{
+    background-color: white;
+    color: black;
+}
+nav{
+    display: block;
+}
+nav>ul{
+    list-style-type: none;
+}
+nav > ul > li > a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    text-align: center;
+    background-color: rgb(137, 216, 19);
+    color: black;
+    border-top: 2px solid green;
+}
+nav > ul > li > a:hover{
+    background-color: white;
+}
+main{
+    width: 90vw;
+   background-color:rgba(233, 193, 13, 0.836) ;
+    margin: auto;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+section > h2{
+    padding-bottom: 20px;
+    font-size: 27px;
+    text-indent: 80px;
+
+}
+section > p{
+    text-align: justify;
+    margin-bottom: 20px;
+    text-indent: 20px;
+}
+/* aqui é copiado */
+img{
+    width: 40%;
+    height: auto;
+    display: block;
+    max-width: 100%;
+    margin-left: 30%;
+    max-height: 500px;
+}
+h2{
+    font-size: 27px;
+    text-indent: 80px;
+}
+table{
+    background-color: rgb(239, 230, 212);
+    border: solid 2px ;
+    margin-left: 15%;
+    font-size: 25px;
+}
+tr{
+   border: solid 2px;    
+}
+footer{
+    height: 45px;;
+    background-color: rgba(241, 241, 30, 0.938);
+    margin-bottom: -8px;
+    padding: 10px;
+    height: auto;
+}footer>h2{
+    
+}
